@@ -1,0 +1,75 @@
+/* Soluzione qui */
+@media screen and (min-width: 768px) { 
+    
+#topbar{
+    justify-content: flex-start
+}
+
+
+main{
+    padding: 40px
+}
+
+.recipe-origin{
+    display: inline;
+}
+
+.recipe-name{
+    font-size: 1.5rem;
+}
+
+.quick-notes ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.quick-notes ul li{
+    width: calc(100% / 3);
+}
+
+.btn{
+    flex-grow: 1;
+}
+
+.ads{
+ display: block;
+}
+
+.presentation img{
+    float: left;
+    margin-right: 12px;
+}
+}
+
+@media screen and (min-width: 992px){
+
+    .quick-notes ul{
+    display: block;
+}
+
+.quick-notes ul li{
+    width: 100%;
+}
+
+.recipe-card{
+    display: inline-flex;
+    width: 100%;
+}
+
+.recipe-video{
+    width: 70%;
+}
+
+.recipe-info{
+    width: 30%;
+}
+
+.social-networks .label{
+    display: inline;
+}
+
+.recipe-name{
+    font-size: 2rem;
+}
+}
